@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Golden Play Button Emblem with sparkles representing CashPlay PK -->
+    <!-- Outer Golden Shield/Hexagon Frame -->
+    <path
+        android:pathData="M54,22 L82,38 L82,70 L54,86 L26,70 L26,38 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFD700">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="26"
+                android:startY="22"
+                android:endX="82"
+                android:endY="86"
+                android:type="linear">
+                <item android:offset="0" android:color="#20FFD700" />
+                <item android:offset="1" android:color="#90FF9100" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Golden Coin/Star -->
+    <path
+        android:pathData="M54,34 L58,44 L69,45 L61,53 L63,64 L54,58 L45,64 L47,53 L39,45 L50,44 Z"
+        android:fillColor="#FFD700"
+        android:strokeWidth="1"
+        android:strokeColor="#FFC107" />
+
+    <!-- Play Symbol overlay -->
+    <path
+        android:pathData="M48,46 L64,54 L48,62 Z"
+        android:fillColor="#00E676" />
+
+    <!-- Sparkle Top Right -->
+    <path
+        android:pathData="M80,24 L82,28 L86,30 L82,32 L80,36 L78,32 L74,30 L78,28 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Sparkle Bottom Left -->
+    <path
+        android:pathData="M28,74 L30,78 L34,80 L30,82 L28,86 L26,82 L22,80 L26,78 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

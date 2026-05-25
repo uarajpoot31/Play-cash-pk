@@ -1,0 +1,6 @@
+{
+  "name": "CashPlay PK",
+  "description": "Premium Android earning app with games, tasks, rewarded ads, daily rewards, referral systems, and instant withdrew to JazzCash & EasyPaisa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
